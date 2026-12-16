@@ -1,0 +1,20 @@
+{
+  "model": "cnn",
+  "epochs": 15,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "batch_size": 256,
+  "img_size": 128,
+  "no_pretrained": false,
+  "data_dir": null,
+  "subset": 0,
+  "seed": 42,
+  "out": "results",
+  "device": "cuda",
+  "trainable_params": 295777,
+  "train_time_s": 73.76913905143738,
+  "best_val_acc": 0.9677,
+  "best_val_auc": 0.99591584,
+  "n_train": 90000,
+  "n_val": 10000
+}

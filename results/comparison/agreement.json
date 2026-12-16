@@ -1,0 +1,7 @@
+{
+  "agree_rate": 0.96665,
+  "both_correct": 19176,
+  "only_cnn_correct": 115,
+  "only_resnet_correct": 552,
+  "both_wrong": 157
+}
